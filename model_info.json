@@ -1,0 +1,146 @@
+{
+  "model_name": "Random Forest - Original",
+  "trained_on": "Original training data (70% of the cleaned bookings)",
+  "metrics": {
+    "Accuracy": 0.8352,
+    "Precision": 0.7562,
+    "Recall": 0.5977,
+    "F1 Score": 0.6676,
+    "ROC-AUC": 0.8963
+  },
+  "all_models": [
+    {
+      "Model": "Random Forest - Original",
+      "Accuracy": 0.8352,
+      "Precision": 0.7562,
+      "Recall": 0.5977,
+      "F1 Score": 0.6676,
+      "ROC-AUC": 0.8963
+    },
+    {
+      "Model": "AdaBoost - Original",
+      "Accuracy": 0.788,
+      "Precision": 0.7464,
+      "Recall": 0.3551,
+      "F1 Score": 0.4812,
+      "ROC-AUC": 0.8458
+    },
+    {
+      "Model": "Random Forest - Synthetic (SDV)",
+      "Accuracy": 0.7238,
+      "Precision": 0.7143,
+      "Recall": 0.0042,
+      "F1 Score": 0.0083,
+      "ROC-AUC": 0.6896
+    },
+    {
+      "Model": "AdaBoost - Synthetic (SDV)",
+      "Accuracy": 0.7231,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1 Score": 0.0,
+      "ROC-AUC": 0.729
+    },
+    {
+      "Model": "Random Forest - Original + Synthetic",
+      "Accuracy": 0.8232,
+      "Precision": 0.7924,
+      "Recall": 0.4897,
+      "F1 Score": 0.6053,
+      "ROC-AUC": 0.8877
+    },
+    {
+      "Model": "AdaBoost - Original + Synthetic",
+      "Accuracy": 0.7471,
+      "Precision": 0.9251,
+      "Recall": 0.0944,
+      "F1 Score": 0.1712,
+      "ROC-AUC": 0.8335
+    }
+  ],
+  "cat_cols": [
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "country_group",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type"
+  ],
+  "options": {
+    "hotel": [
+      "City Hotel",
+      "Resort Hotel"
+    ],
+    "meal": [
+      "BB",
+      "FB",
+      "HB",
+      "SC"
+    ],
+    "country_group": [
+      "BEL",
+      "BRA",
+      "DEU",
+      "ESP",
+      "FRA",
+      "GBR",
+      "IRL",
+      "ITA",
+      "NLD",
+      "Other",
+      "PRT"
+    ],
+    "market_segment": [
+      "Aviation",
+      "Complementary",
+      "Corporate",
+      "Direct",
+      "Groups",
+      "Offline TA/TO",
+      "Online TA"
+    ],
+    "distribution_channel": [
+      "Corporate",
+      "Direct",
+      "GDS",
+      "TA/TO"
+    ],
+    "reserved_room_type": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "deposit_type": [
+      "No Deposit",
+      "Non Refund",
+      "Refundable"
+    ],
+    "customer_type": [
+      "Contract",
+      "Group",
+      "Transient",
+      "Transient-Party"
+    ]
+  },
+  "top_features": {
+    "lead_time": 0.1559,
+    "adr": 0.0974,
+    "total_of_special_requests": 0.0752,
+    "arrival_date_day_of_month": 0.063,
+    "arrival_date_week_number": 0.0614,
+    "country_group_PRT": 0.0601,
+    "stays_in_week_nights": 0.0434,
+    "market_segment_Online TA": 0.0429,
+    "required_car_parking_spaces": 0.0418,
+    "stays_in_weekend_nights": 0.0271
+  }
+}
